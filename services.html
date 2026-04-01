@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Послуги — JustMe Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Just<span>Me</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="services.html" class="active">Послуги</a></li>
+      <li><a href="about.html">Про нас</a></li>
+      <li><a href="booking.html" class="nav-cta">Забронювати</a></li>
+    </ul>
+    <button class="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="about.html">Про нас</a>
+    <a href="booking.html">Забронювати</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="section-label">JustMe Studio</div>
+      <h1>Наші <em>послуги</em></h1>
+      <p>Обери формат, який підходить саме тобі</p>
+    </div>
+  </section>
+
+  <!-- SERVICES LIST -->
+  <section class="services-full">
+    <div class="container">
+
+      <div class="service-card" id="solo">
+        <div class="service-card-number">01</div>
+        <div class="service-card-body">
+          <div class="service-card-badge">Популярне</div>
+          <h2>Самостійна зйомка</h2>
+          <p class="service-card-desc">
+            Студія тільки для тебе. Пульт дистанційного керування, екран реального часу, щоб бачити себе в кадрі. Білий або сірий фон на вибір. Мінімум персоналу — максимум свободи.
+          </p>
+          <ul class="service-includes">
+            <li>✓ Дистанційний пульт керування камерою</li>
+            <li>✓ Екран реального часу</li>
+            <li>✓ Вибір фону: білий або сірий</li>
+            <li>✓ Студія лише для тебе</li>
+          </ul>
+          <div class="service-card-footer">
+            <div class="service-card-price">від 550 грн / год</div>
+            <a href="booking.html" class="btn-primary">Забронювати</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card reverse" id="theme">
+        <div class="service-card-number">02</div>
+        <div class="service-card-body">
+          <div class="service-card-badge seasonal">Сезонне</div>
+          <h2>Тематична фотозона</h2>
+          <p class="service-card-desc">
+            1–2 рази на місяць — сезонні та святкові декорації. День Валентина, Хелловін, Новий рік та інші свята. Ідеально для яскравих святкових знімків.
+          </p>
+          <ul class="service-includes">
+            <li>✓ Святкові та сезонні декорації</li>
+            <li>✓ Тематичний реквізит</li>
+            <li>✓ Унікальний фон під тему</li>
+            <li>✓ Ексклюзивний дизайн зони</li>
+          </ul>
+          <div class="service-card-footer">
+            <div class="service-card-price">від 750 грн / год</div>
+            <a href="booking.html" class="btn-primary">Забронювати</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card" id="blogger">
+        <div class="service-card-number">03</div>
+        <div class="service-card-body">
+          <div class="service-card-badge blogger">Для контенту</div>
+          <h2>Пакет для блогерів</h2>
+          <p class="service-card-desc">
+            Від 2 годин для повноцінної контент-зйомки. Зміна фонів, реквізит, час на переодягання. Ідеально для брендів і креаторів, яким потрібно багато якісного контенту за один сеанс.
+          </p>
+          <ul class="service-includes">
+            <li>✓ Мінімум 2 години</li>
+            <li>✓ Кілька варіантів фонів</li>
+            <li>✓ Реквізит для зйомки</li>
+            <li>✓ Зона для переодягання</li>
+          </ul>
+          <div class="service-card-footer">
+            <div class="service-card-price">від 500 грн / год</div>
+            <a href="booking.html" class="btn-primary">Забронювати</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card coming-soon" id="photo">
+        <div class="service-card-number">04</div>
+        <div class="service-card-body">
+          <div class="service-card-badge soon">Незабаром</div>
+          <h2>Фотограф <span class="optional">(опціонально)</span></h2>
+          <p class="service-card-desc">
+            Додаткова послуга — якщо хочеш, щоб хтось знімав тебе. Залишайся собою — тепер із підтримкою професіонала поруч.
+          </p>
+          <ul class="service-includes muted">
+            <li>○ Професійний фотограф</li>
+            <li>○ Творча допомога та підказки</li>
+            <li>○ Обробка фотографій</li>
+          </ul>
+          <div class="service-card-footer">
+            <div class="service-card-price muted">Скоро</div>
+            <button class="btn-disabled" disabled>Незабаром</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-label">Питання</div>
+      <h2 class="section-title">Часті запитання</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Чи потрібно мати досвід фотозйомки? <span>+</span></button>
+          <div class="faq-a">Ні, зовсім! Студія обладнана так, щоб усе було інтуїтивно зрозуміло. Пульт простий у використанні, а екран у реальному часі допомагає бачити себе в кадрі.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Що взяти із собою? <span>+</span></button>
+          <div class="faq-a">Тільки себе та бажаний одяг. Усе необхідне обладнання вже є в студії. Для пакету блогерів радимо взяти кілька образів.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Як відбувається бронювання? <span>+</span></button>
+          <div class="faq-a">Заповни форму на сторінці «Бронювання», оберіть дату і час. Після підтвердження внесіть передоплату — і місце ваше!</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Чи можна прийти з подругою? <span>+</span></button>
+          <div class="faq-a">Так! Студія приватна, але ви можете прийти вдвох або невеликою компанією. Уточніть це при бронюванні.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Обрала свій формат?</h2>
+      <p>Забронюй час онлайн за кілька хвилин</p>
+      <a href="booking.html" class="btn-primary">Забронювати →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Just<span>Me</span> Studio</div>
+      <nav class="footer-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="about.html">Про нас</a>
+        <a href="booking.html">Бронювання</a>
+      </nav>
+      <div class="footer-copy">
+        © Кравчук Юлія 2026 · <a href="mailto:yulia.kravchuk2005@gmail.com">yulia.kravchuk2005@gmail.com</a><br>
+        <small>Сайт розроблено Кравчук Юлія</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Бронювання — JustMe Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Just<span>Me</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="services.html">Послуги</a></li>
+      <li><a href="about.html">Про нас</a></li>
+      <li><a href="booking.html" class="nav-cta active">Забронювати</a></li>
+    </ul>
+    <button class="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="about.html">Про нас</a>
+    <a href="booking.html">Забронювати</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero short">
+    <div class="page-hero-content">
+      <div class="section-label">Онлайн-бронювання</div>
+      <h1>Обери <em>свій час</em></h1>
+      <p>Заповни форму і ми підтвердимо бронювання</p>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section class="booking-section">
+    <div class="container booking-container">
+
+      <!-- FORM -->
+      <div class="booking-form-wrap">
+        <div id="bookingForm">
+          <h2 class="form-title">Форма бронювання</h2>
+
+          <!-- STEP 1: Personal info -->
+          <div class="form-step active" id="step1">
+            <div class="step-label">Крок 1 з 3 — Ваші дані</div>
+            <div class="form-group">
+              <label for="lastName">Прізвище *</label>
+              <input type="text" id="lastName" placeholder="Шевченко" required />
+            </div>
+            <div class="form-group">
+              <label for="firstName">Ім'я *</label>
+              <input type="text" id="firstName" placeholder="Оксана" required />
+            </div>
+            <div class="form-group">
+              <label for="patronymic">По батькові</label>
+              <input type="text" id="patronymic" placeholder="Миколаївна" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Номер телефону *</label>
+              <input type="tel" id="phone" placeholder="+380 XX XXX XX XX" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+            <button class="btn-primary full-width" onclick="nextStep(2)">Далі →</button>
+          </div>
+
+          <!-- STEP 2: Date & time -->
+          <div class="form-step" id="step2">
+            <div class="step-label">Крок 2 з 3 — Дата та час</div>
+
+            <div class="form-group">
+              <label for="service">Послуга *</label>
+              <select id="service">
+                <option value="">Оберіть послугу</option>
+                <option value="solo">Самостійна зйомка — від 550 грн/год</option>
+                <option value="theme">Тематична фотозона — від 750 грн/год</option>
+                <option value="blogger">Пакет для блогерів — від 500 грн/год</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="bookDate">Дата *</label>
+              <input type="date" id="bookDate" required />
+            </div>
+
+            <div class="form-group">
+              <label>Час початку *</label>
+              <div class="time-slots" id="timeSlots">
+                <button type="button" class="time-slot" onclick="selectTime(this, '10:00')">10:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '11:00')">11:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '12:00')">12:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '13:00')">13:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '14:00')">14:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '15:00')">15:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '16:00')">16:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '17:00')">17:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '18:00')">18:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '19:00')">19:00</button>
+                <button type="button" class="time-slot" onclick="selectTime(this, '20:00')">20:00</button>
+              </div>
+              <input type="hidden" id="selectedTime" />
+            </div>
+
+            <div class="form-group">
+              <label for="duration">Тривалість *</label>
+              <select id="duration">
+                <option value="1">1 година</option>
+                <option value="2">2 години</option>
+                <option value="3">3 години</option>
+                <option value="4">4 години</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="comment">Коментар / побажання</label>
+              <textarea id="comment" rows="3" placeholder="Розкажіть про свої побажання або особливі потреби..."></textarea>
+            </div>
+
+            <div class="form-btns">
+              <button class="btn-ghost" onclick="prevStep(1)">← Назад</button>
+              <button class="btn-primary" onclick="nextStep(3)">Далі →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Prepayment -->
+          <div class="form-step" id="step3">
+            <div class="step-label">Крок 3 з 3 — Передоплата</div>
+
+            <div class="booking-summary" id="bookingSummary">
+              <!-- Filled by JS -->
+            </div>
+
+            <div class="prepayment-block">
+              <h3>Передоплата</h3>
+              <p>Для підтвердження бронювання необхідна передоплата у розмірі <strong>200 грн</strong>. Решта суми — при відвідуванні студії.</p>
+
+              <div class="payment-methods">
+                <div class="payment-method" onclick="selectPayment(this, 'monobank')">
+                  <div class="pm-icon">🟨</div>
+                  <div>
+                    <strong>Monobank</strong>
+                    <small>Карта 5375 4141 XXXX XXXX</small>
+                  </div>
+                </div>
+                <div class="payment-method" onclick="selectPayment(this, 'privat')">
+                  <div class="pm-icon">🟩</div>
+                  <div>
+                    <strong>ПриватБанк</strong>
+                    <small>Карта 4149 XXXX XXXX XXXX</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-top:1.5rem">
+                <label for="payConfirm">Номер квитанції / скріншот (необов'язково)</label>
+                <input type="text" id="payConfirm" placeholder="Номер транзакції або опис платежу" />
+              </div>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="agreeTerms" />
+                <span>Я погоджуюсь з умовами бронювання та правилами студії</span>
+              </label>
+            </div>
+
+            <div class="form-btns">
+              <button class="btn-ghost" onclick="prevStep(2)">← Назад</button>
+              <button class="btn-primary" onclick="submitBooking()">Підтвердити бронювання ✓</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- SUCCESS STATE -->
+        <div id="successMessage" style="display:none" class="success-state">
+          <div class="success-icon">✓</div>
+          <h2>Бронювання прийнято!</h2>
+          <p>Дякуємо! Ми зв'яжемося з вами найближчим часом для підтвердження. Перевірте ваш email.</p>
+          <a href="index.html" class="btn-primary" style="margin-top:2rem">На головну</a>
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR INFO -->
+      <aside class="booking-aside">
+        <div class="aside-card">
+          <h3>Як це працює</h3>
+          <div class="aside-steps">
+            <div class="aside-step">
+              <div class="aside-step-num">1</div>
+              <div>Заповни форму та обери зручний час</div>
+            </div>
+            <div class="aside-step">
+              <div class="aside-step-num">2</div>
+              <div>Внеси передоплату для підтвердження</div>
+            </div>
+            <div class="aside-step">
+              <div class="aside-step-num">3</div>
+              <div>Отримай підтвердження на email</div>
+            </div>
+            <div class="aside-step">
+              <div class="aside-step-num">4</div>
+              <div>Приходь і знімай!</div>
+            </div>
+          </div>
+        </div>
+        <div class="aside-card">
+          <h3>Графік роботи</h3>
+          <div class="schedule">
+            <div class="schedule-row"><span>Пн–Пт</span><span>10:00–21:00</span></div>
+            <div class="schedule-row"><span>Сб–Нд</span><span>09:00–22:00</span></div>
+          </div>
+        </div>
+        <div class="aside-card">
+          <h3>Контакти</h3>
+          <p>Є питання? Ми завжди на зв'язку!</p>
+          <a href="mailto:yulia.kravchuk2005@gmail.com" class="aside-link">📧 yulia.kravchuk2005@gmail.com</a>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Just<span>Me</span> Studio</div>
+      <nav class="footer-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="about.html">Про нас</a>
+        <a href="booking.html">Бронювання</a>
+      </nav>
+      <div class="footer-copy">
+        © Кравчук Юлія 2026 · <a href="mailto:yulia.kravchuk2005@gmail.com">yulia.kravchuk2005@gmail.com</a><br>
+        <small>Сайт розроблено Кравчук Юлія</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

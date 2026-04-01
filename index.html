@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JustMe Studio — Твоя студія. Твій час.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Just<span>Me</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Головна</a></li>
+      <li><a href="services.html">Послуги</a></li>
+      <li><a href="about.html">Про нас</a></li>
+      <li><a href="booking.html" class="nav-cta">Забронювати</a></li>
+    </ul>
+    <button class="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="about.html">Про нас</a>
+    <a href="booking.html">Забронювати</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Selfie Studio · Київ</p>
+      <h1 class="hero-title">
+        Твоя студія.<br>
+        <em>Твій час.</em><br>
+        Лише ти.
+      </h1>
+      <p class="hero-desc">
+        JustMe Studio — це місце, де не треба посміхатись на замовлення. Тут немає фотографа, який дивиться у видошукач і рахує до трьох. Є тільки ти, простір і пульт у твоїй руці.
+      </p>
+      <div class="hero-btns">
+        <a href="booking.html" class="btn-primary">Забронювати час</a>
+        <a href="services.html" class="btn-ghost">Переглянути послуги</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="camera-frame">
+        <div class="frame-corner tl"></div>
+        <div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div>
+        <div class="frame-corner br"></div>
+        <div class="frame-center">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="18" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="40" cy="40" r="8" fill="currentColor" opacity="0.3"/>
+            <path d="M16 28h8l4-6h24l4 6h8v28H16V28z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <circle cx="62" cy="32" r="2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="shutter-ring"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY SECTION -->
+  <section class="why">
+    <div class="container">
+      <div class="section-label">Чому JustMe?</div>
+      <div class="why-grid">
+        <div class="why-card" style="--d:0.1s">
+          <div class="why-icon">✦</div>
+          <h3>Повна приватність</h3>
+          <p>Студія лише для тебе. Без сторонніх поглядів, без незручних пауз. Просто ти і камера.</p>
+        </div>
+        <div class="why-card" style="--d:0.2s">
+          <div class="why-icon">◎</div>
+          <h3>Пульт у твоїх руках</h3>
+          <p>Дистанційне керування камерою, екран у реальному часі — знімай так, як тобі зручно.</p>
+        </div>
+        <div class="why-card" style="--d:0.3s">
+          <div class="why-icon">◈</div>
+          <h3>Без обмежень по кадрах</h3>
+          <p>Знімай стільки, скільки хочеш. Зупиняйся. Пробуй знову. Жодних лімітів.</p>
+        </div>
+        <div class="why-card" style="--d:0.4s">
+          <div class="why-icon">⬡</div>
+          <h3>Зручне бронювання</h3>
+          <p>Обери зручний час онлайн і приходь. Усе просто й швидко — без дзвінків.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW -->
+  <section class="services-preview">
+    <div class="container">
+      <div class="section-label">Наші послуги</div>
+      <h2 class="section-title">Обери своє</h2>
+      <div class="services-row">
+        <div class="service-item">
+          <span class="service-tag">Популярне</span>
+          <h3>Самостійна зйомка</h3>
+          <p>Студія тільки для тебе. Пульт, екран реального часу, білий або сірий фон.</p>
+          <div class="service-price">від 550 грн / год</div>
+        </div>
+        <div class="service-divider"></div>
+        <div class="service-item">
+          <h3>Тематична фотозона</h3>
+          <p>1–2 рази на місяць сезонні та святкові декорації для особливих знімків.</p>
+          <div class="service-price">від 750 грн / год</div>
+        </div>
+        <div class="service-divider"></div>
+        <div class="service-item">
+          <h3>Пакет для блогерів</h3>
+          <p>Від 2 годин для контент-зйомки. Зміна фонів, реквізит, час на переодягання.</p>
+          <div class="service-price">від 500 грн / год</div>
+        </div>
+      </div>
+      <div class="center-btn">
+        <a href="services.html" class="btn-outline">Всі послуги →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Готова бути собою у кадрі?</h2>
+      <p>Обери зручний час і забронюй студію прямо зараз</p>
+      <a href="booking.html" class="btn-primary">Забронювати →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Just<span>Me</span> Studio</div>
+      <nav class="footer-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="about.html">Про нас</a>
+        <a href="booking.html">Бронювання</a>
+      </nav>
+      <div class="footer-copy">
+        © Кравчук Юлія 2026 · <a href="mailto:yulia.kravchuk2005@gmail.com">yulia.kravchuk2005@gmail.com</a><br>
+        <small>Сайт розроблено Кравчук Юлія</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

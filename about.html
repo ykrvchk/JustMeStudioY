@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Про нас — JustMe Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">Just<span>Me</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="services.html">Послуги</a></li>
+      <li><a href="about.html" class="active">Про нас</a></li>
+      <li><a href="booking.html" class="nav-cta">Забронювати</a></li>
+    </ul>
+    <button class="burger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Головна</a>
+    <a href="services.html">Послуги</a>
+    <a href="about.html">Про нас</a>
+    <a href="booking.html">Забронювати</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="section-label">Наша історія</div>
+      <h1>Про <em>JustMe</em></h1>
+      <p>Місце, де народилась ідея бути собою у кадрі</p>
+    </div>
+  </section>
+
+  <!-- STORY SECTION -->
+  <section class="story">
+    <div class="container">
+
+      <div class="story-block">
+        <div class="story-num">01</div>
+        <div class="story-content">
+          <h2>Як все почалось</h2>
+          <p>Ідея JustMe народилась із простого відчуття незручності. Ти хочеш гарні фото — для себе, для соціальних мереж, просто щоб мати — але класична фотостудія лякає. Незнайомий фотограф, незрозумілі команди, відчуття, що ти «не так» стоїш.</p>
+          <p>А смартфон у дзеркалі ванної — не те, що ти хотіла.</p>
+        </div>
+      </div>
+
+      <div class="story-block alt">
+        <div class="story-num">02</div>
+        <div class="story-content">
+          <h2>Для кого це місце</h2>
+          <p>JustMe Studio створена для тих, хто знає, чого хоче, але потребує простору для цього. Для інтровертів, яким комфортніше без чужих очей. Для блогерів, яким потрібен контент без черги та поспіху.</p>
+          <p>Для всіх, хто хоче бути у кадрі — і при цьому залишатись собою.</p>
+        </div>
+      </div>
+
+      <div class="story-block">
+        <div class="story-num">03</div>
+        <div class="story-content">
+          <h2>Як це працює</h2>
+          <p>Ти бронюєш час онлайн, приходиш — і студія твоя. Пульт дистанційного керування камерою, екран у реальному часі, щоб бачити себе в кадрі, мінімум персоналу поруч.</p>
+          <p>Ніхто не підказує позу, не рахує кадри, не поспішає. Ти сам режисер своєї зйомки.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy">
+    <div class="container">
+      <div class="philosophy-inner">
+        <div class="section-label">Наша філософія</div>
+        <blockquote>
+          Ми віримо, що кожна людина заслуговує на гарні фотографії.
+        </blockquote>
+        <p class="philosophy-text">
+          Незалежно від того, чи вона публічна персона або просто хоче красиво виглядати у профілі. JustMe — це не про ідеальність. Це про справжність. Про момент, коли ти сам вирішуєш, який ти в кадрі.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values">
+    <div class="container">
+      <div class="section-label">Наші цінності</div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">⟡</div>
+          <h3>Приватність</h3>
+          <p>Твій час у студії — твій особистий простір. Без зайвих очей і суджень.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">◎</div>
+          <h3>Свобода</h3>
+          <p>Ніяких правил щодо поз і виразів. Знімай так, як хочеш і скільки хочеш.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">✦</div>
+          <h3>Справжність</h3>
+          <p>Ми за природні, живі знімки. Ти не маєш бути ідеальним — тільки собою.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">◈</div>
+          <h3>Простота</h3>
+          <p>Зручне бронювання, зрозуміле обладнання, без зайвих складнощів.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Готова познайомитись із собою у кадрі?</h2>
+      <p>Забронюй час і відчуй студію самостійно</p>
+      <a href="booking.html" class="btn-primary">Забронювати →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Just<span>Me</span> Studio</div>
+      <nav class="footer-nav">
+        <a href="index.html">Головна</a>
+        <a href="services.html">Послуги</a>
+        <a href="about.html">Про нас</a>
+        <a href="booking.html">Бронювання</a>
+      </nav>
+      <div class="footer-copy">
+        © Кравчук Юлія 2026 · <a href="mailto:yulia.kravchuk2005@gmail.com">yulia.kravchuk2005@gmail.com</a><br>
+        <small>Сайт розроблено Кравчук Юлія</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
